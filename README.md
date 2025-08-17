@@ -1,14 +1,14 @@
 ## Hi There, Im Bonolo Mohlala
 
 🎓 An Honours Student in BIS Information Science at the University of Pretoria  
-💻 Aspiring Data Analyst | Future Data Scientist | Python Enthusiast  
-📊 Currently learning **Data Analysis with Python (pandas, matplotlib, NumPy)**  
-📚 Always exploring new projects and open to collaboration  
+💻 Aspiring Data Analyst | Future Data Scientist | Python Enthusiast | sports fanatic
+📊 Currently learning **Data Analysis with Python (pandas, matplotlib, NumPy) as a self taught programmer**  
+📚 Always exploring new projects, always open to collaboration and suggestions
 
 ---
 
 ## 🔑 My Skills
-- **Programming:** Python (Basics, Data Analysis, Pandas, NumPy, Matplotlib)  
+- **Programming:** Python (Basics, Data Analysis, Pandas, NumPy, Matplotlib), HTML & CSS
 - **Data Tools:** Excel, SQL (beginner), Jupyter Notebook, Github  
 - **Other:** Competitive Intelligence, Research & Analysis  
 
